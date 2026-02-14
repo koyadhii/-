@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine Surprise 🌸</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #ffd6e0, #fff1c1);
+        overflow: hidden;
+        font-family: "Comic Sans MS", cursive;
+        text-align: center;
+        color: #ff4f81;
+    }
+
+    .card {
+        margin-top: 80px;
+        background: white;
+        display: inline-block;
+        padding: 25px;
+        border-radius: 25px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+        margin: 0;
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    button {
+        margin-top: 10px;
+        padding: 10px 18px;
+        border: none;
+        border-radius: 20px;
+        background: #ff4f81;
+        color: white;
+        font-size: 14px;
+    }
+
+    .flower {
+        position: absolute;
+        font-size: 22px;
+        animation: float linear infinite;
+        opacity: 0.8;
+    }
+
+    @keyframes float {
+        from { transform: translateY(-10vh) rotate(0deg); }
+        to { transform: translateY(110vh) rotate(360deg); }
+    }
+
+    #message {
+        margin-top: 10px;
+        font-size: 15px;
+        color: #ff7aa2;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Happy Valentine Raaaaa 🌸</h1>
+    <p>Untuk kamu yang bisa apa apa sendiri (˶˃𐃷˂˶)</p>
+    <button onclick="showMessage()">Pencet Aku 😁</button>
+    <div id="message"></div>
+</div>
+
+<script>
+    const flowers = ["🌸","🌼","🌺","🌷","💐","🌹"];
+
+    function createFlower() {
+        const flower = document.createElement("div");
+        flower.className = "flower";
+        flower.innerText = flowers[Math.floor(Math.random() * flowers.length)];
+
+        flower.style.left = Math.random() * 100 + "vw";
+        flower.style.animationDuration = (Math.random() * 4 + 3) + "s";
+
+        document.body.appendChild(flower);
+
+        setTimeout(() => flower.remove(), 7000);
+    }
+
+    setInterval(createFlower, 400);
+
+    function showMessage() {
+        document.getElementById("message").innerText =
+            "HEHEHE.. SEMANGATTT TERUS YAAAAAA DIKITTT LAGII KE JEPANGGG. TETEPP JAGAAA KESEHATAN.JANGAN LUPAA ISTIRAHATT,HAPPY SELALU,HARI HARINYA FULL SENYUM,SHUKUDAINYA CEPET BERES HEHEHE🌸ODAIJINI,LAGI GABISA NGASIH BUNGA ASLI GOMEN EHEHE(ﾉ≧ڡ≦)";
+    }
+</script>
+
+</body>
+</html>
